@@ -1,35 +1,53 @@
-# JavaScript Unit Testing - The Practical Guide Code & Course Materials
+# JavaScript Unit Testing - The Practical Guide
 
-This repository contains code snapshots and other attachments (e.g., slides) for our [JavaScript Unit Testing - The Practical Guide](https://acad.link/testing) course.
+This repository contains the code and course materials for the ["JavaScript Unit Testing - The Practical Guide"](https://acad.link/testing) course by Academind.
 
-You may use the provided resources to follow along with the course, debug your code or to compare your solution to Maximilian's. Re-distributing course materials (including the content provided with this repository) is not permitted.
+## How to Use This Repository
 
-# How To Use
+This repository is structured to help you follow along with the course and find the code for each section.
 
-This repository contains multiple [branches](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). Every branch represents a course section and contains the resources that belong to that section.
+### Branches
 
-For example, the branch [03-basics](https://github.com/academind/js-testing-practical-guide-code/tree/03-basics) contains all course resources (e.g., code snapshots) that belong to section 3 ("Testing Basics") of the course.
+The repository is divided into branches, where each branch corresponds to a section of the course. You can switch between branches using the branch dropdown at the top of the repository page.
 
-You can switch branches via the dropdown in the top left corner of this repository page.
+For example, the `03-basics` branch contains the code for the "Testing Basics" section of the course.
 
-# Provided Resources
+### Folder Structure
 
-In most branches (i.e., for most course sections), you find the following folders in the repository branch:
+Within each branch, you will find the following folders:
 
-- **`/code`**: Contains multiple subfolders with different code snapshots for this course section (also see [Using Code Snapshots](#using-code-snapshots))
-- **`/slides`**: Contains section slides (if slides were shown / used in the section)
-- **`/extra-files`**: Contains any extra files that were used (e.g., starting project code snapshots)
+*   `/code`: Contains the code snapshots for each lesson in the section. The snapshots are numbered to match the order of the lessons.
+*   `/slides`: Contains the slides for the section (if applicable).
+*   `/extra-files`: Contains any extra files used in the section.
 
-# Using Code Snapshots
+### Code Snapshots
 
-Code snapshots (which you find in `/code`) are there for you to compare your code to mine and find + fix errors you might have in your code.
+The `/code` folder contains subfolders for each lesson, which are named to make it easy to find the code for a specific topic. You can browse the code directly on GitHub or download it to your local machine.
 
-You can either view my code directly here on Github (you can open + view code files without issues here) or you download the snapshots. To download (or [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)) the snapshots, simply use the **"Code" button** in the top right corner of the repository. This allows you to download the currently selected branch. You can then browse the code snapshots locally on your machine.
+## Running the Code
 
-The subfolders in the `/code` folder are named such that mapping them to the course lectures is straightforward.
+To run the code for a specific lesson, navigate to the corresponding folder within the `/code` directory and follow these steps:
 
-# Running The Provided Code
+1.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+2.  **Run the tests:**
+    ```bash
+    npm test
+    ```
 
-The provided code is primarily meant to be used for code comparisons (i.e., so that you can compare your code to mine to find + fix errors). 
+This will run the tests using `vitest` and display the results in your terminal.
 
-But you can also run my project code by navigating into the respective code snapshots subfolder (i.e., a subfolder in the `/code` folder) and executing `npm install` followed by `npm test` there.
+## About the Course
+
+This repository is a companion to the ["JavaScript Unit Testing - The Practical Guide"](https://acad.link/testing) course. The course provides a comprehensive introduction to unit testing in JavaScript, covering topics such as:
+
+*   The basics of unit testing
+*   Writing good tests
+*   Integration testing
+*   Mocking and spies
+*   Testing asynchronous code
+*   And much more!
+
+If you haven't already, you can enroll in the course on the [Academind website](https://acad.link/testing).
